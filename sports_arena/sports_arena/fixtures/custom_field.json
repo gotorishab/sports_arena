@@ -1,0 +1,15 @@
+[
+	{
+		"doctype": "Custom Field",
+		"name": "Sales Invoice-arena_booking",
+		"dt": "Sales Invoice",
+		"fieldname": "arena_booking",
+		"fieldtype": "Link",
+		"options": "Arena Booking",
+		"label": "Arena Booking",
+		"insert_after": "amended_from",
+		"read_only": 1,
+		"allow_in_quick_entry": 0,
+		"translatable": 0
+	}
+]
